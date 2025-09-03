@@ -53,7 +53,9 @@ Ce dataset est idéal pour l’analyse de performances commerciales et la créat
 4. **Graphiques et visualisations** : mise en place de graphiques dynamiques
 5. **Tableau de bord final** : assemblage interactif avec segments et filtres
 
-## 📈 Résultat attendu
+## 📈 Résultat 
+
+
 
 * Un **tableau de bord Excel interactif** qui permet de :
 
@@ -66,4 +68,5 @@ Ce dataset est idéal pour l’analyse de performances commerciales et la créat
 ## 🔗 Liens utiles
 
 [Documentation Excel](https://support.microsoft.com/fr-fr/excel)
+
 [Kaggle Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
